@@ -1,0 +1,279 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Bangambe Events — Occasions, Staged Right</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,600;0,9..144,700;1,9..144,500&family=Work+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="grain"></div>
+
+<!-- ===== NAV ===== -->
+<header class="site-header">
+  <div class="header-inner">
+    <a href="#top" class="brand">Bangambe<span>Events</span></a>
+    <nav class="main-nav" id="main-nav">
+      <a href="#about">Studio</a>
+      <a href="#services">Services</a>
+      <a href="#calendar">Calendar</a>
+      <a href="#work">Work</a>
+      <a href="#contact" class="nav-cta">Start a plan</a>
+    </nav>
+    <button class="nav-toggle" id="nav-toggle" aria-label="Toggle menu" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</header>
+
+<!-- ===== HERO ===== -->
+<section class="hero" id="top">
+  <div class="hero-inner">
+    <p class="eyebrow">Full‑service event production — est. 2016</p>
+    <h1 class="hero-title">Every occasion<br> deserves a <em>proper</em> stage.</h1>
+    <p class="hero-lede">Bangambe Events plans, builds, and runs weddings, festivals, launches, and private gatherings from first sketch to the last song of the night.</p>
+    <div class="hero-actions">
+      <a href="#contact" class="btn btn-solid">Start a plan</a>
+      <a href="#work" class="btn btn-line">See recent work</a>
+    </div>
+    <div class="hero-stats">
+      <div><strong>240+</strong><span>events staged</span></div>
+      <div><strong>9</strong><span>cities covered</span></div>
+      <div><strong>98%</strong><span>rebooked us</span></div>
+    </div>
+  </div>
+  <div class="hero-mark" aria-hidden="true">
+    <svg viewBox="0 0 420 380" class="hero-svg">
+      <!-- string lights -->
+      <path d="M10 40 Q210 -10 410 40" class="wire"/>
+      <circle cx="45" cy="43" r="5" class="bulb bulb-1"/>
+      <circle cx="115" cy="24" r="5" class="bulb bulb-2"/>
+      <circle cx="190" cy="14" r="5" class="bulb bulb-3"/>
+      <circle cx="265" cy="18" r="5" class="bulb bulb-1"/>
+      <circle cx="335" cy="30" r="5" class="bulb bulb-2"/>
+      <circle cx="390" cy="45" r="5" class="bulb bulb-3"/>
+
+      <!-- tent -->
+      <path d="M60 240 L210 90 L360 240 Z" class="tent-roof"/>
+      <path d="M210 90 L210 240" class="tent-pole"/>
+      <path d="M60 240 L135 150 L210 240" class="tent-fold"/>
+      <path d="M210 240 L285 150 L360 240" class="tent-fold"/>
+      <path d="M60 240 L360 240" class="tent-base"/>
+      <path d="M150 240 L150 300 Q150 320 170 320 L250 320 Q270 320 270 300 L270 240" class="tent-entry"/>
+
+      <!-- stage platform -->
+      <rect x="20" y="248" width="380" height="14" rx="2" class="stage"/>
+      <rect x="35" y="262" width="16" height="26" class="stage-leg"/>
+      <rect x="369" y="262" width="16" height="26" class="stage-leg"/>
+
+      <!-- chairs -->
+      <g class="chair" transform="translate(70,265)">
+        <path d="M0 26 L0 4 L18 4 L18 30 M0 15 L18 15" />
+      </g>
+      <g class="chair" transform="translate(320,265)">
+        <path d="M0 26 L0 4 L18 4 L18 30 M0 15 L18 15" />
+      </g>
+    </svg>
+  </div>
+</section>
+
+<!-- ===== MARQUEE TICKER (signature element) ===== -->
+<div class="ticker" id="calendar">
+  <div class="ticker-track" id="ticker-track">
+    <!-- duplicated in JS for seamless loop -->
+  </div>
+</div>
+
+<!-- ===== ABOUT ===== -->
+<section class="about" id="about">
+  <div class="section-head">
+    <p class="eyebrow">The studio</p>
+    <h2>We handle the parts <br>you shouldn't have to.</h2>
+  </div>
+  <div class="about-grid">
+    <p class="about-copy">
+      Bangambe Events started as a two-person crew building stages for neighborhood festivals.
+      Today we run a full production floor — design, logistics, vendors, sound, and the day-of
+      choreography that makes an event feel effortless to everyone standing in the room.
+      We keep every team small and senior, so the person who plans your event is the person who runs it.
+    </p>
+    <div class="about-list">
+      <div class="about-item">
+        <span class="num">01</span>
+        <div>
+          <h3>One planner, start to finish</h3>
+          <p>No handoffs. The person you brief is the person on-site the day of.</p>
+        </div>
+      </div>
+      <div class="about-item">
+        <span class="num">02</span>
+        <div>
+          <h3>Vendors we've vetted for years</h3>
+          <p>A standing bench of caterers, sound crews, and florists we trust with our name.</p>
+        </div>
+      </div>
+      <div class="about-item">
+        <span class="num">03</span>
+        <div>
+          <h3>A live run-sheet, not a binder</h3>
+          <p>Everyone on site works from the same minute-by-minute schedule, updated in real time.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== SERVICES ===== -->
+<section class="services" id="services">
+  <div class="section-head light">
+    <p class="eyebrow">What we plan</p>
+    <h2>Four kinds of gathering.<br>One standard of care.</h2>
+  </div>
+  <div class="service-grid">
+    <article class="service-card">
+      <span class="service-index">Weddings</span>
+      <h3>Weddings &amp; unions</h3>
+      <p>From intimate ceremonies to 400-guest receptions — design, seating, timeline, and the vendor army it takes to pull it off.</p>
+    </article>
+    <article class="service-card">
+      <span class="service-index">Corporate</span>
+      <h3>Corporate &amp; launches</h3>
+      <p>Product launches, conferences, and staff milestones, staged to match the brand standing behind them.</p>
+    </article>
+    <article class="service-card">
+      <span class="service-index">Festivals</span>
+      <h3>Cultural &amp; community festivals</h3>
+      <p>Multi-day outdoor programming — permits, stage builds, vendor rows, and crowd flow that actually flows.</p>
+    </article>
+    <article class="service-card">
+      <span class="service-index">Private</span>
+      <h3>Private celebrations</h3>
+      <p>Milestone birthdays, anniversaries, and homecomings, planned with the same rigor as our largest productions.</p>
+    </article>
+  </div>
+</section>
+
+<!-- ===== PROCESS ===== -->
+<section class="process">
+  <div class="section-head">
+    <p class="eyebrow">How a plan comes together</p>
+    <h2>Five steps. No surprises.</h2>
+  </div>
+  <ol class="process-list">
+    <li><span>Brief</span>We meet, walk the venue if there is one, and set a budget everyone agrees to.</li>
+    <li><span>Design</span>Mood boards, floor plans, and a vendor shortlist come back within two weeks.</li>
+    <li><span>Book</span>Contracts, deposits, and scheduling — handled and tracked in one shared sheet.</li>
+    <li><span>Rehearse</span>A walkthrough with every vendor, so the day-of has nothing left to guess at.</li>
+    <li><span>Run</span>Our team is on-site from load-in to load-out. You get to actually attend your own event.</li>
+  </ol>
+</section>
+
+<!-- ===== WORK / GALLERY ===== -->
+<section class="work" id="work">
+  <div class="section-head">
+    <p class="eyebrow">Recent work</p>
+    <h2>A few rooms we've built.</h2>
+  </div>
+  <div class="work-grid">
+    <div class="work-card wc-1"><span>Adaeze &amp; Kwame — Garden Wedding</span></div>
+    <div class="work-card wc-2"><span>Northline Summit — Product Launch</span></div>
+    <div class="work-card wc-3"><span>Bangambe Street Festival — Year 6</span></div>
+    <div class="work-card wc-4"><span>The Okafors' 60th — Private Estate</span></div>
+    <div class="work-card wc-5"><span>Lumen Co. — Staff Gala</span></div>
+    <div class="work-card wc-6"><span>Harvest Market — Community Day</span></div>
+  </div>
+</section>
+
+<!-- ===== TESTIMONIALS ===== -->
+<section class="testimonials">
+  <div class="testimonial-track">
+    <blockquote>
+      <p>“They took a guest list and a headache and turned it into the best day of our year. We didn't touch a single vendor call.”</p>
+      <cite>— Adaeze O., Wedding client</cite>
+    </blockquote>
+    <blockquote>
+      <p>“Our launch ran on a schedule that Bangambe wrote and then quietly enforced all night. Nothing slipped.”</p>
+      <cite>— Northline Summit, Corporate client</cite>
+    </blockquote>
+    <blockquote>
+      <p>“Six years running our festival with them and the crowd flow has never once bottlenecked. That's the whole job, done right.”</p>
+      <cite>— Community Festival Board</cite>
+    </blockquote>
+  </div>
+</section>
+
+<!-- ===== CONTACT ===== -->
+<section class="contact" id="contact">
+  <div class="contact-inner">
+    <div class="section-head">
+      <p class="eyebrow">Start a plan</p>
+      <h2>Tell us the date.<br>We'll take it from there.</h2>
+    </div>
+    <form class="contact-form" id="contact-form" novalidate>
+      <div class="form-row">
+        <label for="name">Name</label>
+        <input type="text" id="name" name="name" required>
+      </div>
+      <div class="form-row">
+        <label for="email">Email</label>
+        <input type="email" id="email" name="email" required>
+      </div>
+      <div class="form-row two-col">
+        <div>
+          <label for="event-type">Event type</label>
+          <select id="event-type" name="event-type">
+            <option>Wedding</option>
+            <option>Corporate / launch</option>
+            <option>Festival</option>
+            <option>Private celebration</option>
+            <option>Something else</option>
+          </select>
+        </div>
+        <div>
+          <label for="date">Target date</label>
+          <input type="date" id="date" name="date">
+        </div>
+      </div>
+      <div class="form-row">
+        <label for="details">A few details</label>
+        <textarea id="details" name="details" rows="4" placeholder="Guest count, city, anything you already know..."></textarea>
+      </div>
+      <button type="submit" class="btn btn-solid">Send the brief</button>
+      <p class="form-status" id="form-status" role="status"></p>
+    </form>
+  </div>
+</section>
+
+<!-- ===== FOOTER ===== -->
+<footer class="site-footer">
+  <div class="footer-inner">
+    <a href="#top" class="brand">Bangambe<span>Events</span></a>
+    <div class="footer-cols">
+      <div>
+        <h4>Studio</h4>
+        <a href="#about">About</a>
+        <a href="#services">Services</a>
+        <a href="#work">Work</a>
+      </div>
+      <div>
+        <h4>Contact</h4>
+        <a href="mailto:hello@bangambe.events">hello@bangambe.events</a>
+        <a href="tel:+15551234567">+1 (555) 123‑4567</a>
+      </div>
+      <div>
+        <h4>Follow</h4>
+        <a href="#">Instagram</a>
+        <a href="#">Facebook</a>
+      </div>
+    </div>
+  </div>
+  <p class="footer-note">© <span id="year"></span> Bangambe Events. All plans staged with care.</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
